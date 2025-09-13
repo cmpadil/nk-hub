@@ -1,0 +1,34 @@
+hub NK
+shortLabel NK_Lung
+longLabel Human_NK_cells_Lung_ATACseq
+useOneFile on
+email [padillac@pitt.edu](mailto:padillac@pitt.edu)
+
+genome hg38
+
+track Human_Lung_NK
+compositeTrack on  
+shortLabel NK_lung_ATAC
+longLabel Human_NK_cells_Lung_ATAC
+type bigWig  
+
+	track NK_NOR_lung
+	parent Human_Lung_NK on
+	type bigWig
+	shortLabel NK_NOR_ATAC
+	longLabel Human_NK_cells_Healthy_Lung
+	autoScale group
+	maxHeightPixels 128:64:11
+	logo on
+	bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a472135b78501a041b3f9bc/display?to_ext=bigwig
+
+	track NK_SSc_lung
+	parent Human_Lung_NK on
+	type bigWig
+	shortLabel NK_SSc_ATAC
+	longLabel Human_NK_cells_SSc_Lung
+	autoScale group
+	maxHeightPixels 128:64:11
+	logo on
+	bigDataUrl https://usegalaxy.org/api/datasets/f9cad7b01a472135b863fe79acb47950/display?to_ext=bigwig
+
